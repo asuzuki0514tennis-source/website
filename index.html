@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="glass-container">
+        <div class="clock" id="clock">00:00</div>
+        
+        <div class="search-wrapper">
+            <div class="search-bar">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" placeholder="Search the web..." id="search-input">
+            </div>
+        </div>
+
+        <div class="quick-links">
+            <a href="https://google.com" target="_blank" class="link-card">
+                <div class="icon">🔍</div>
+                <span>Google</span>
+            </a>
+            <a href="https://youtube.com" target="_blank" class="link-card">
+                <div class="icon">📺</div>
+                <span>YouTube</span>
+            </a>
+            <a href="https://github.com" target="_blank" class="link-card">
+                <div class="icon">💻</div>
+                <span>GitHub</span>
+            </a>
+            <a href="https://gmail.com" target="_blank" class="link-card">
+                <div class="icon">📧</div>
+                <span>Gmail</span>
+            </a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
